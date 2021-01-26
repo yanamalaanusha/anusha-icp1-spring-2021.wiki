@@ -17,5 +17,7 @@ faced some issues on mount
 6.screenshots that shows the successful execution of each required step of your code?
 ans.  https://github.com/yanamalaanusha/anusha-icp1-spring-2021/issues/1
 7.output file link if avaialble?
-
+https://github.com/yanamalaanusha/anusha-icp1-spring-2021/blob/main/Untitled5.ipynb
+https://github.com/yanamalaanusha/anusha-icp1-spring-2021/blob/main/Untitled6.ipynb
+https://github.com/yanamalaanusha/anusha-icp1-spring-2021/blob/main/Untitled7.ipynb
 8.video link.include the video of all the task that you have performed in the wiki page
