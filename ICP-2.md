@@ -1,4 +1,5 @@
 1. Summarize what did you learn in the class?
+I learned about Natural Learning Processing,information extraction,information retreival,traditional approaches on information extraction and N-Gram based approaches and bootstrapping. 
 
 2.did you successfully completed your ICP?
 yes
