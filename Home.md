@@ -9,6 +9,8 @@ https://github.com/yanamalaanusha/anusha-icp1-spring-2021/blob/main/icp3.ipynb
 
 
 4)Documentation / wiki Report Link 
+
+https://github.com/yanamalaanusha/anusha-icp1-spring-2021/wiki/Home/_edit
 https://github.com/yanamalaanusha/anusha-icp1-spring-2021/commit/3291c261e66ccfa169a92ded93985761490da5ad
 
 
