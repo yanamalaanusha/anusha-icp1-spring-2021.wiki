@@ -9,12 +9,14 @@ https://github.com/yanamalaanusha/anusha-icp1-spring-2021/blob/main/icp3.ipynb
 
 
 4)Documentation / wiki Report Link 
+https://github.com/yanamalaanusha/anusha-icp1-spring-2021/commit/3291c261e66ccfa169a92ded93985761490da5ad
 
 
 5)Video Link of your ICP execution (YouTube or another video platform)
 
 
-6)Difficulty Level of the Lesson (Tutorial/ICP/Assignment) 
+6)Difficulty Level of the Lesson (Tutorial/ICP/Assignment)
+easy 
 
 
  
