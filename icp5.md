@@ -41,6 +41,7 @@ https://github.com/yanamalaanusha/anusha-icp1-spring-2021/tree/main/ICP%205/Docu
 https://github.com/yanamalaanusha/anusha-icp1-spring-2021/wiki/icp5
 
 5)Video Link of your ICP execution (YouTube or another video platform)
+https://youtu.be/cJxx4wZy03g
 
 6)Difficulty Level of the Lesson (Tutorial/ICP/Assignment) 
 easy
