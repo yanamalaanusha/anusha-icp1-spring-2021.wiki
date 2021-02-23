@@ -12,6 +12,7 @@ a).Find out the top10 TF-IDF words for the above input.
 <img src="https://user-images.githubusercontent.com/77987081/108803779-870f5900-75c1-11eb-806b-9cc677dd7ebb.png" alt="alt text" width="700" height="350">
 
 b.)Find out the top10 TF-IDF words for the lemmatized input
+<img src="https://user-images.githubusercontent.com/77987081/108803919-f08f6780-75c1-11eb-88cd-8ce1e8d1b175.png" alt="alt text" width="700" height="350">
 
 
 1)Summarize what you learned in this Lesson
