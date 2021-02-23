@@ -13,6 +13,7 @@ a).Find out the top10 TF-IDF words for the above input.
 
 b.)Find out the top10 TF-IDF words for the lemmatized input
 <img src="https://user-images.githubusercontent.com/77987081/108803919-f08f6780-75c1-11eb-88cd-8ce1e8d1b175.png" alt="alt text" width="700" height="350">
+c).Find out the top10TF-IDF words for the n-gram based input.
 
 
 1)Summarize what you learned in this Lesson
