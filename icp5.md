@@ -11,6 +11,9 @@ Create 5 separate text files containing text data (blogs,news articles etc)and p
 a).Find out the top10 TF-IDF words for the above input.
 <img src="https://user-images.githubusercontent.com/77987081/108803779-870f5900-75c1-11eb-806b-9cc677dd7ebb.png" alt="alt text" width="700" height="350">
 
+b.)Find out the top10 TF-IDF words for the lemmatized input
+
+
 1)Summarize what you learned in this Lesson
 Information Retrieval,Vector Space Model,Term Frequency,Document Frequency,word2vec,Global vectors for word Represention.
 
