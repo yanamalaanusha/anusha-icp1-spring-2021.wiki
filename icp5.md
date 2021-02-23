@@ -22,6 +22,7 @@ a.Try without NLP
 <img src="https://user-images.githubusercontent.com/77987081/108804195-97740380-75c2-11eb-8ecd-975f282afe17.png" alt="alt text" width="700" height="350">
 
 b.Try with Lemmatization
+<img src="https://user-images.githubusercontent.com/77987081/108804249-c38f8480-75c2-11eb-80b6-7dea12a9aeb2.png" alt="alt text" width="700" height="350">
 
 c.Try with NGrams
 
