@@ -25,6 +25,7 @@ b.Try with Lemmatization
 <img src="https://user-images.githubusercontent.com/77987081/108804249-c38f8480-75c2-11eb-80b6-7dea12a9aeb2.png" alt="alt text" width="700" height="350">
 
 c.Try with NGrams
+<img src="https://user-images.githubusercontent.com/77987081/108804307-ed48ab80-75c2-11eb-9c91-e3ca5aafee01.png" alt="alt text" width="700" height="350">
 
 1)Summarize what you learned in this Lesson
 Information Retrieval,Vector Space Model,Term Frequency,Document Frequency,word2vec,Global vectors for word Represention.
