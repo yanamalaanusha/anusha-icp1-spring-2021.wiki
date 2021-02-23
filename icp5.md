@@ -14,7 +14,15 @@ a).Find out the top10 TF-IDF words for the above input.
 b.)Find out the top10 TF-IDF words for the lemmatized input
 <img src="https://user-images.githubusercontent.com/77987081/108803919-f08f6780-75c1-11eb-88cd-8ce1e8d1b175.png" alt="alt text" width="700" height="350">
 c).Find out the top10TF-IDF words for the n-gram based input.
+<img src="https://user-images.githubusercontent.com/77987081/108804074-48c66980-75c2-11eb-9de5-3b31e7b53d32.png" alt="alt text" width="700" height="350">
 
+
+2.Write a simple spark program to read a dataset and find the W2V similar words (words with higher cosine similarity) for the Top10 TF-IDF Words
+a.Try without NLP
+
+b.Try with Lemmatization
+
+c.Try with NGrams
 
 1)Summarize what you learned in this Lesson
 Information Retrieval,Vector Space Model,Term Frequency,Document Frequency,word2vec,Global vectors for word Represention.
