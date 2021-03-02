@@ -10,3 +10,4 @@ The coherence score is
 
 c)show your pyLDAvis visualization.
 <img src="https://user-images.githubusercontent.com/77987081/109592762-ceec2e00-7b35-11eb-9ad9-580e0db1faba.png" alt="alt text" width="700" height="350">
+ *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99
