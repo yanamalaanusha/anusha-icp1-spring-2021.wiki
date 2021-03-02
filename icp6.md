@@ -55,6 +55,7 @@ https://user-images.githubusercontent.com/77987081/109594957-9f3f2500-7b39-11eb-
 https://user-images.githubusercontent.com/77987081/109595025-be3db700-7b39-11eb-9a17-2627d1c1fa07.png
 
 *b)The coherence score is
+https://user-images.githubusercontent.com/77987081/109595118-e6c5b100-7b39-11eb-9ad3-f0c93b09e414.png
 
 *c)show your pyLDAvis visualization
 
