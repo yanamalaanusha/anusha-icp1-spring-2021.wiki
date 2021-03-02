@@ -14,3 +14,54 @@ c)show your pyLDAvis visualization.
 <img src="https://user-images.githubusercontent.com/77987081/109593022-4752ef00-7b36-11eb-9ffc-d752fc96c9f4.png" alt="alt text" width="700" height="350">
 *b)The coherence score is 
 <img src="https://user-images.githubusercontent.com/77987081/109593122-6baecb80-7b36-11eb-891c-caf7912894f4.png" alt="alt text" width="700" height="350">
+*c)show your pyLDAvis visualization
+<img src="https://user-images.githubusercontent.com/77987081/109593250-a0bb1e00-7b36-11eb-8e9f-fdd3789ae01c.png" alt="alt text" width="700" height="350">
+*a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99
+
+*b)The coherence score is
+
+*c)show your pyLDAvis visualization
+
+*a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99
+
+*b)The coherence score is
+
+*c)show your pyLDAvis visualization
+
+*a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99
+
+*b)The coherence score is
+
+*c)show your pyLDAvis visualization
+
+*a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99
+
+*b)The coherence score is
+
+*c)show your pyLDAvis visualization
+
+*a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99
+
+*b)The coherence score is
+
+*c)show your pyLDAvis visualization
+
+*a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99
+
+*b)The coherence score is
+
+*c)show your pyLDAvis visualization
+
+*a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99
+
+*b)The coherence score is
+
+*c)show your pyLDAvis visualization
+
+*a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99
+
+*b)The coherence score is
+
+*c)show your pyLDAvis visualization
+
+
