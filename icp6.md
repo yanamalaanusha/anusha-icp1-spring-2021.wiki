@@ -109,6 +109,6 @@ no.of topics=5,passes=20,eta=0.62 and no-below=0.3 and no-above=0.9 The coherenc
 
 5)In your opinion, for each of these 3 hyperparameters what is the best value and why ?  
 The best value is no.of topics=5,passes=20,eta=0.62 and no-below=0.7 and no-above=0.5
-The coherence score is 0.360
+The coherence score is 0.360.
 
 
