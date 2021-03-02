@@ -58,6 +58,7 @@ https://user-images.githubusercontent.com/77987081/109595025-be3db700-7b39-11eb-
 https://user-images.githubusercontent.com/77987081/109595118-e6c5b100-7b39-11eb-9ad3-f0c93b09e414.png
 
 *c)show your pyLDAvis visualization
+https://user-images.githubusercontent.com/77987081/109595165-ffce6200-7b39-11eb-9a7b-315bebffb6d3.png
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=0.7,no-above=0.5
 
