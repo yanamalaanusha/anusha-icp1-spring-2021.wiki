@@ -85,5 +85,30 @@ https://user-images.githubusercontent.com/77987081/109595165-ffce6200-7b39-11eb-
 <img src="https://user-images.githubusercontent.com/77987081/109595802-3193f880-7b3b-11eb-829b-0a0b7c9fef91.png" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
+<img src="https://user-images.githubusercontent.com/77987081/109595917-50928a80-7b3b-11eb-8f4d-99f1faeb81eb.png" alt="alt text" width="700" height="350">
+
+3)Write down thecoherence scores, the 3 hyperparameters and their values, and compare them with each other and with the base line source code values (coherence score = 0.423).
+no.of topics=5,passes=20,eta=0.62 and no-below=0.3 and no-above=0.9 The coherence score is 0.415 and compare them with each other and with the base line source code values (3,0.984)
+ no.of topics=5,passes=20,eta=0.62 and no-below=0.4 and no-above=1.0 The coherence score is 0.4351 compare them with each other and with the base line source code values (1,0.9794)(4,0.014)
+ no.of topics=5,passes=20,eta=0.62 and no-below=0.5 and no-above=1.2 The coherence score is 0.547 compare them with each other and with the base line source code values (1,0.325)(2,0.66)
+ no.of topics=5,passes=20,eta=0.62 and no-below=1.0 and no-above=0.2 The coherence score is 0.4277 compare them with each other and with the base line source code values (1,0.7374),(3,0.2554)
+ no.of topics=5,passes=20,eta=0.62 and no-below=0.1 and no-above=0.7 The coherence score is 0.375 compare them with each other and with the base line source code values (3,0.905)
+ no.of topics=5,passes=20,eta=0.62 and no-below=0.7 and no-above=0.5 The coherence score is 0.360 compare them with each other and with the base line source code values (3,0.0039)
+ no.of topics=5,passes=20,eta=0.62 and no-below=2.4 and no-above=0.83 The coherence score is 0.408 compare them with each other and with the base line source code values (0,0.581)(4,0.402)
+ no.of topics=5,passes=20,eta=0.62 and no-below=1.3 and no-above=0.98 The coherence score is 0.377 compare them with each other and with the base line source code values (3,0.0039)
+
+4)Justify your selection of 3 hyperparameters and their respective values in each of these runs.
+ no.of topics=5,passes=20,eta=0.62 and no-below=0.3 and no-above=0.9 The coherence score is 0.415
+ no.of topics=5,passes=20,eta=0.62 and no-below=0.4 and no-above=1.0 The coherence score is 0.4351
+ no.of topics=5,passes=20,eta=0.62 and no-below=0.5 and no-above=1.2 The coherence score is 0.547
+ no.of topics=5,passes=20,eta=0.62 and no-below=1.0 and no-above=0.2 The coherence score is 0.4277
+ no.of topics=5,passes=20,eta=0.62 and no-below=0.1 and no-above=0.7 The coherence score is 0.375
+ no.of topics=5,passes=20,eta=0.62 and no-below=0.7 and no-above=0.5 The coherence score is 0.360
+ no.of topics=5,passes=20,eta=0.62 and no-below=2.4 and no-above=0.83 The coherence score is 0.408
+ no.of topics=5,passes=20,eta=0.62 and no-below=1.3 and no-above=0.98 The coherence score is 0.377
+
+5)In your opinion, for each of these 3 hyperparameters what is the best value and why ?  
+The best value is no.of topics=5,passes=20,eta=0.62 and no-below=0.7 and no-above=0.5
+The coherence score is 0.360
 
 
