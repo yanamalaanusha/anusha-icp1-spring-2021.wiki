@@ -9,3 +9,4 @@ The coherence score is
 <img src="https://user-images.githubusercontent.com/77987081/109592466-508f8c00-7b35-11eb-86f5-538ab9b8ecb4.png" alt="alt text" width="700" height="350">
 
 c)show your pyLDAvis visualization.
+<img src="https://user-images.githubusercontent.com/77987081/109592762-ceec2e00-7b35-11eb-9ad9-580e0db1faba.png" alt="alt text" width="700" height="350">
