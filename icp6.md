@@ -43,22 +43,22 @@ c)show your pyLDAvis visualization.
 <img src="https://user-images.githubusercontent.com/77987081/109594612-1d4efc00-7b39-11eb-8e19-605606ce962a.png" alt="alt text" width="700" height="350">
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=1.0,no-above=0.2
-https://user-images.githubusercontent.com/77987081/109594707-47a0b980-7b39-11eb-9e33-17fcb3e9d00c.png
+<img src="https://user-images.githubusercontent.com/77987081/109594707-47a0b980-7b39-11eb-9e33-17fcb3e9d00c.png" alt="alt text" width="700" height="350">
 
 *b)The coherence score is
 <img src="https://user-images.githubusercontent.com/77987081/109594853-79b21b80-7b39-11eb-9cd2-136bfe6b173f.png" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
-https://user-images.githubusercontent.com/77987081/109594957-9f3f2500-7b39-11eb-9f7b-458034d1a5e7.png
+<img src="https://user-images.githubusercontent.com/77987081/109594957-9f3f2500-7b39-11eb-9f7b-458034d1a5e7.png" alt="alt text" width="700" height="350">
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=0.1,no-above=0.7
-https://user-images.githubusercontent.com/77987081/109595025-be3db700-7b39-11eb-9a17-2627d1c1fa07.png
+<img src="https://user-images.githubusercontent.com/77987081/109595025-be3db700-7b39-11eb-9a17-2627d1c1fa07.png" alt="alt text" width="700" height="350">
 
 *b)The coherence score is
-https://user-images.githubusercontent.com/77987081/109595118-e6c5b100-7b39-11eb-9ad3-f0c93b09e414.png
+<img src="https://user-images.githubusercontent.com/77987081/109595118-e6c5b100-7b39-11eb-9ad3-f0c93b09e414.png" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
-https://user-images.githubusercontent.com/77987081/109595165-ffce6200-7b39-11eb-9a7b-315bebffb6d3.png
+<img src="https://user-images.githubusercontent.com/77987081/109595165-ffce6200-7b39-11eb-9a7b-315bebffb6d3.png" alt="alt text" width="700" height="350">
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=0.7,no-above=0.5
 <img src="https://user-images.githubusercontent.com/77987081/109595236-242a3e80-7b3a-11eb-9d19-1f8da78df3f7.png" alt="alt text" width="700" height="350">
