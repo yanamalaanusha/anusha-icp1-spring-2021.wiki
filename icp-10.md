@@ -7,13 +7,14 @@ Sentiment analysis is a natural language processing technique used to determine 
 Running the source code:
 
 <img src="https://user-images.githubusercontent.com/46681107/114643083-9bef9b00-9c9a-11eb-8021-9f9ebbd7520b.png" alt="alttext" width="700" height="350">
-<img src="https://user-images.githubusercontent.com/77987081/114643374-289a5900-9c9b-11eb-9339-c824ed478057.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77987081/114643536-76af5c80-9c9b-11eb-8b1f-45b474a2e2a5.png" alt="alttext" width="700" height="350">
+
 ## Task2:
 ## a.change the train/test ratio and compare your findings with the original train/test split (70/30). Explain why you are observing these changes (if any).
 Changing the ratio and analyzing the results
 
 the ratio train 80% and test 20%. Also, the model is fitting more closely to data which is reflected in val_accuracy
-
+<img src="https://user-images.githubusercontent.com/77987081/114643374-289a5900-9c9b-11eb-9339-c824ed478057.png" alt="alttext" width="700" height="350">
 <img src="https://user-images.githubusercontent.com/77987081/114638238-cbc58f80-9ce8-11eb-83d5-13733ecf8bc9.png" alt="alttext" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/77987081/114636899-c0249980-9ce5-11eb-8cb0-9066bd9b8cc2.png" alt="alttext" width="700" height="350">
