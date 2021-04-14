@@ -79,3 +79,9 @@ Reducing sampling of negative and neutral tweets results in low accuracy.
 <img src="https://user-images.githubusercontent.com/77987081/114648002-a5c9cc00-9ca3-11eb-8376-26ac4ca611ec.png" alt="alttext" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/77987081/114648087-d3167a00-9ca3-11eb-83af-66a1e4036dbd.png" alt="alttext" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/77987081/114648170-fe996480-9ca3-11eb-9ef8-09d472945840.png" alt="alttext" width="700" height="350">
+
+# e.Change the batch size and report the difference in model performance if any.
+
+Increasing the batch size results in good accuracy
