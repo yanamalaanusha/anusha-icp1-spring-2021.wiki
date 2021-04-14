@@ -10,7 +10,7 @@ Running the source code:
 <img src="https://user-images.githubusercontent.com/77987081/114643536-76af5c80-9c9b-11eb-8b1f-45b474a2e2a5.png" alt="alttext" width="700" height="350">
 
 ## Task2:
-## a.change the train/test ratio and compare your findings with the original train/test split (70/30). Explain why you are observing these changes (if any).
+# a.change the train/test ratio and compare your findings with the original train/test split (70/30). Explain why you are observing these changes (if any).
 Changing the ratio and analyzing the results
 
 the ratio train 80% and test 20%. Also, the model is fitting more closely to data which is reflected in val_accuracy
@@ -33,23 +33,10 @@ And for train 60% and test 40% less accuracy
 <img src="https://user-images.githubusercontent.com/77987081/114647108-21c31480-9ca2-11eb-9d39-78363b991001.png" alt="alttext" width="700" height="350">
 
 
-
-
-
-
-
-<img src="https://user-images.githubusercontent.com/77987081/114638238-cbc58f80-9ce8-11eb-83d5-13733ecf8bc9.png" alt="alttext" width="700" height="350">
-
-<img src="https://user-images.githubusercontent.com/77987081/114636899-c0249980-9ce5-11eb-8cb0-9066bd9b8cc2.png" alt="alttext" width="700" height="350">
-
-<img src="https://user-images.githubusercontent.com/77987081/114638355-10512b00-9ce9-11eb-9cc7-4d115e07bec3.png" alt="alttext" width="700" height="350">
-
-<img src="https://user-images.githubusercontent.com/77987081/114638533-78077600-9ce9-11eb-85da-5c6c957ba31a.png" alt="alttext" width="700" height="350">
-
 And for train 60% and test 40% less accuracy
 
-## b.Change the number of layers in the model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings.
-### If we add more layers then the accuracy is very less comparatively
+# b.Change the number of layers in the model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings. 
+ # If we add more layers then the accuracy is very less comparatively
 
 <img src="https://user-images.githubusercontent.com/77987081/114638937-49d66600-9cea-11eb-991f-97e85eb6e967.png" alt="alttext" width="700" height="350">
 
@@ -61,7 +48,7 @@ And for train 60% and test 40% less accuracy
 
 <img src="https://user-images.githubusercontent.com/77987081/114639252-f9133d00-9cea-11eb-8886-b1c89b87bb0e.png" alt="alttext" width="700" height="350">
 
-## c.Change the dropout ratio in the model and compare results with the original configuration (drop out =0.5). Explain any observed changes.
+# c.Change the dropout ratio in the model and compare results with the original configuration (drop out =0.5). Explain any observed changes.
 
 Dropout ratio of 0.2 resulted in good accuracy and there is no much difference in accuracy if we decrease the dropout ratio to 0.2
 
@@ -77,7 +64,7 @@ Dropout ratio of 0.2 resulted in good accuracy and there is no much difference i
 
 <img src="https://user-images.githubusercontent.com/77987081/114645518-472e3d80-9cf7-11eb-952c-a53f3549a11e.png" alt="alttext" width="700" height="350">
 
-### d.Reduce the sampling of negative and neutral tweets and train the model again and compare it performance with original model.
+# d.Reduce the sampling of negative and neutral tweets and train the model again and compare it performance with original model.
 
 Reducing sampling of negative and neutral tweets results in low accuracy. 
 
