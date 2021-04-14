@@ -81,3 +81,5 @@ Dropout ratio of 0.2 resulted in good accuracy and there is no much difference i
 Reducing sampling of negative and neutral tweets results in low accuracy. 
 
 <img src="https://user-images.githubusercontent.com/77987081/114646119-4e098000-9cf8-11eb-8ca9-6644717e6bdc.png" alt="alttext" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/77987081/114646260-9163ee80-9cf8-11eb-9c4b-0f794ede19eb.png" alt="alttext" width="700" height="350">
