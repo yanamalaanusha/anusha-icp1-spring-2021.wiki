@@ -86,4 +86,21 @@ Reducing sampling of negative and neutral tweets results in low accuracy.
 
 Increasing the batch size results in good accuracy
 
-<img src="https://github.com/yanamalaanusha/anusha-icp1-spring-2021/files/6308135/img.jpg.docx" alt="alttext" width="700" height="350">
+Hyper parameters    Input values	accuracy	
+Train/test ratio	80/30           0.93166
+                        60/40           0.89802	
+
+No.of layers	Addition of a layer        0.93
+                  Removing a layer         0.935
+	
+Dropout ratio	      0.8                 0.8444
+                      0.2                  0.846
+	
+Sampling of negative
+And neutral tweets     5000               0.896
+                      10000               0.94	
+
+Batch size	     1024                0.948
+                     128                  0.946	
+
+
