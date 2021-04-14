@@ -36,6 +36,7 @@ And for train 60% and test 40% less accuracy
 
 
 
+
 <img src="https://user-images.githubusercontent.com/77987081/114638238-cbc58f80-9ce8-11eb-83d5-13733ecf8bc9.png" alt="alttext" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/77987081/114636899-c0249980-9ce5-11eb-8cb0-9066bd9b8cc2.png" alt="alttext" width="700" height="350">
@@ -73,3 +74,4 @@ Dropout ratio of 0.2 resulted in good accuracy and there is no much difference i
 
 <img src="https://user-images.githubusercontent.com/77987081/114645082-59f44280-9cf6-11eb-8010-6c95392583e7.png" alt="alttext" width="700" height="350">
 
+<img src="https://user-images.githubusercontent.com/77987081/114645518-472e3d80-9cf7-11eb-952c-a53f3549a11e.png" alt="alttext" width="700" height="350">
