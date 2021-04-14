@@ -1,4 +1,4 @@
-### icp 10: Sentimental Analysis
+### ### icp 10: Sentimental Analysis
 # Tasks to be completed:
 # Task1
 ## Sentimental Analysis:
@@ -75,3 +75,7 @@ Dropout ratio of 0.2 resulted in good accuracy and there is no much difference i
 <img src="https://user-images.githubusercontent.com/77987081/114645082-59f44280-9cf6-11eb-8010-6c95392583e7.png" alt="alttext" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/77987081/114645518-472e3d80-9cf7-11eb-952c-a53f3549a11e.png" alt="alttext" width="700" height="350">
+
+### d.Reduce the sampling of negative and neutral tweets and train the model again and compare it performance with original model.
+
+Reducing sampling of negative and neutral tweets results in low accuracy. 
