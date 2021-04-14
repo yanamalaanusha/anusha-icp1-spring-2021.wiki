@@ -85,3 +85,5 @@ Reducing sampling of negative and neutral tweets results in low accuracy.
 # e.Change the batch size and report the difference in model performance if any.
 
 Increasing the batch size results in good accuracy
+
+<img src="https://github.com/yanamalaanusha/anusha-icp1-spring-2021/files/6308135/img.jpg.docx" alt="alttext" width="700" height="350">
