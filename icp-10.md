@@ -14,6 +14,8 @@ Running the source code:
 Changing the ratio and analyzing the results
 
 the ratio train 80% and test 20%. Also, the model is fitting more closely to data which is reflected in val_accuracy
+<img src="https://user-images.githubusercontent.com/77987081/114644150-97c47d00-9c9c-11eb-8045-535a34e9eca9.png" alt="alttext" width="700" height="350">
+
 <img src="https://user-images.githubusercontent.com/77987081/114643374-289a5900-9c9b-11eb-9339-c824ed478057.png" alt="alttext" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/77987081/114643862-14a32700-9c9c-11eb-9079-1725d59a6e29.png" alt="alttext" width="700" height="350">
