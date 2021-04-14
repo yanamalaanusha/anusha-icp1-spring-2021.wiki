@@ -86,6 +86,10 @@ Reducing sampling of negative and neutral tweets results in low accuracy.
 
 Increasing the batch size results in good accuracy
 
+<img src="https://user-images.githubusercontent.com/77987081/114661277-5ec7ef00-9d14-11eb-80eb-f9f40b6372ce.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77987081/114661294-64bdd000-9d14-11eb-92f2-8373c4120337.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77987081/114661338-71dabf00-9d14-11eb-9f43-2f4e80a9c044.png" alt="alttext" width="700" height="350">
+### f.Report all the changes into a tabular form for easy comparison.
 Hyper parameters    Input values	accuracy	
 Train/test ratio	80/30    -       0.93166,
                         60/40        -   0.89802	
