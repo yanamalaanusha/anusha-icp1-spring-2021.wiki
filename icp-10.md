@@ -21,3 +21,8 @@ the ratio train 80% and test 20%. Also, the model is fitting more closely to dat
 <img src="https://user-images.githubusercontent.com/77987081/114638355-10512b00-9ce9-11eb-9cc7-4d115e07bec3.png" alt="alttext" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/77987081/114638533-78077600-9ce9-11eb-85da-5c6c957ba31a.png" alt="alttext" width="700" height="350">
+
+And for train 60% and test 40% less accuracy
+
+## b.Change the number of layers in the model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings.
+### If we add more layers then the accuracy is very less comparatively
