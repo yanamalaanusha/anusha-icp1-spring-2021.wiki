@@ -71,3 +71,5 @@ Dropout ratio of 0.2 resulted in good accuracy and there is no much difference i
 
 <img src="https://user-images.githubusercontent.com/77987081/114639837-6ffd0580-9cec-11eb-9ad7-6abe06c6e7d5.png" alt="alttext" width="700" height="350">
 
+<img src="https://user-images.githubusercontent.com/77987081/114645082-59f44280-9cf6-11eb-8010-6c95392583e7.png" alt="alttext" width="700" height="350">
+
