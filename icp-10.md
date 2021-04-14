@@ -22,7 +22,13 @@ the ratio train 80% and test 20%. Also, the model is fitting more closely to dat
 
 <img src="https://user-images.githubusercontent.com/77987081/114643976-4a481000-9c9c-11eb-8ea6-ac4b5d6d6ea9.png" alt="alttext" width="700" height="350">
 
+And for train 60% and test 40% less accuracy
+
 <img src="https://user-images.githubusercontent.com/77987081/114644326-e8d47100-9c9c-11eb-9be6-60fe4dbb2f88.png" alt="alttext" width="700" height="350">
+
+
+
+
 
 
 
