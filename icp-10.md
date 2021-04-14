@@ -75,3 +75,5 @@ Reducing sampling of negative and neutral tweets results in low accuracy.
 <img src="https://user-images.githubusercontent.com/77987081/114646420-d2f49980-9cf8-11eb-94fe-1b360109ea4e.png" alt="alttext" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/77987081/114647640-0efd0f80-9ca3-11eb-8b83-fd526fdd6fc0.png" alt="alttext" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/77987081/114648002-a5c9cc00-9ca3-11eb-8376-26ac4ca611ec.png" alt="alttext" width="700" height="350">
