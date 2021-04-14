@@ -26,3 +26,7 @@ And for train 60% and test 40% less accuracy
 
 ## b.Change the number of layers in the model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings.
 ### If we add more layers then the accuracy is very less comparatively
+
+<img src="https://user-images.githubusercontent.com/77987081/114638937-49d66600-9cea-11eb-991f-97e85eb6e967.png" alt="alttext" width="700" height="350">
+
+
