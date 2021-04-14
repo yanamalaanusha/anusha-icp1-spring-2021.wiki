@@ -39,7 +39,7 @@ And for train 60% and test 40% less accuracy
 
 ## c.Change the dropout ratio in the model and compare results with the original configuration (drop out =0.5). Explain any observed changes.
 
-Dropout ratio of 0.8 resulted in good accuracy and there is no much difference in accuracy if we decrease the dropout ratio to 0.2
+Dropout ratio of 0.2 resulted in good accuracy and there is no much difference in accuracy if we decrease the dropout ratio to 0.2
 
 <img src="https://user-images.githubusercontent.com/77987081/114639482-9bcbbb80-9ceb-11eb-9804-e47b7a4a637f.png" alt="alttext" width="700" height="350">
 
