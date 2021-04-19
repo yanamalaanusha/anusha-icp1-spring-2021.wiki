@@ -53,8 +53,8 @@ Changed accordingly num_filters = 8 filter_size = 5 pool_size = 3
 
 <img src="https://user-images.githubusercontent.com/77987081/115302330-f15afa80-a127-11eb-8597-a481ca9c2c54.png" alt="alttext" width="700" height="350">
 
-Challenges faced:
-If we are Predicting 20 Imahes, Corresponding labels are not matching with the prediction labeling.
+## Challenges faced:
+If we are Predicting 20 Images, Corresponding labels are not matching with the prediction labeling.
 
-Video Url:
+## Video Url:
 
