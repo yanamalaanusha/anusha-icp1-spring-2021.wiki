@@ -34,5 +34,7 @@ Changed Parameters according to the model
 # Creating Encoder
 reducing our input from 3072-> 1024-> 784 -> 512 -> 256 -> 128 -> 64 (encoder path), then expand it back up 64 -> 128 -> 256 -> 512 -> 784(decoder path).
 
+<img src="https://user-images.githubusercontent.com/77987081/115300401-8c9ea080-a125-11eb-8b12-cc5d0ba35722.png" alt="alttext" width="700" height="350">
 
+# ADAM optimizer
 
