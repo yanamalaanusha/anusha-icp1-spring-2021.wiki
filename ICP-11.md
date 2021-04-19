@@ -28,5 +28,11 @@ The classes are completely mutually exclusive. There is no overlap between autom
 
 Reduce our input from 3072-> 1024->784 -> 512 -> 256 -> 128 -> 64, encoder path then expand it back up 64 -> 128 -> 256 -> 512 -> 784, decoder path
 
+<img src="https://user-images.githubusercontent.com/77987081/115299884-f5d1e400-a124-11eb-971c-6ee4d788f50e.png" alt="alttext" width="700" height="350">
+
+Changed Parameters according to the model
+# Creating Encoder
+reducing our input from 3072-> 1024-> 784 -> 512 -> 256 -> 128 -> 64 (encoder path), then expand it back up 64 -> 128 -> 256 -> 512 -> 784(decoder path).
+
 
 
