@@ -24,4 +24,9 @@ The classes are completely mutually exclusive. There is no overlap between autom
 
 # IMPLEMENTATION
 ## Importing dataset from keras.io
+<img src="https://user-images.githubusercontent.com/77987081/115299429-675d6280-a124-11eb-8aca-862381e4de60.png" alt="alttext" width="700" height="350">
+
+Reduce our input from 3072-> 1024->784 -> 512 -> 256 -> 128 -> 64, encoder path then expand it back up 64 -> 128 -> 256 -> 512 -> 784, decoder path
+
+
 
