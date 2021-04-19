@@ -49,9 +49,9 @@ Changed accordingly num_filters = 10 filter_size = 7 pool_size = 5
 <img src="https://user-images.githubusercontent.com/77987081/115301548-f4a1b680-a126-11eb-92f8-9f6d98ae75d0.png" alt="alttext" width="700" height="350">
 
 ## Model Predictions:
-<img src="https://user-images.githubusercontent.com/77987081/115302305-ea33ec80-a127-11eb-9cdb-e82fa9936da0.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77987081/115310664-cd9db180-a133-11eb-830d-aa4fbf3efb5a.png" alt="alttext" width="700" height="350">
 
-<img src="https://user-images.githubusercontent.com/77987081/115302330-f15afa80-a127-11eb-8597-a481ca9c2c54.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77987081/115310702-e7d78f80-a133-11eb-9dfc-30e61cc6c4c9.png" alt="alttext" width="700" height="350">
 
 ## Challenges faced:
 If we are Predicting 20 Images, Corresponding labels are not matching with the prediction labeling.
