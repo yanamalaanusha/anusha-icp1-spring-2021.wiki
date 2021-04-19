@@ -37,8 +37,8 @@ reducing our input from 3072-> 1024-> 784 -> 512 -> 256 -> 128 -> 64 (encoder pa
 <img src="https://user-images.githubusercontent.com/77987081/115300401-8c9ea080-a125-11eb-8b12-cc5d0ba35722.png" alt="alttext" width="700" height="350">
 
 # ADAM optimizer
-<img src="https://user-images.githubusercontent.com/77987081/115300723-eef7a100-a125-11eb-9c6d-4785ba67fabd.png" alt="alttext" width="700" height="350">
-<img src="https://user-images.githubusercontent.com/77987081/115300957-3847f080-a126-11eb-816d-8d5f647d5e33.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77987081/115310244-1bfe8080-a133-11eb-8cb1-190641f36042.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77987081/115310325-3d5f6c80-a133-11eb-85a5-4997ebe25096.png" alt="alttext" width="700" height="350">
 
 
 ## We’ll be using the simpler Sequential model since our CNN will be a linear stack of layers.
