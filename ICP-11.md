@@ -9,5 +9,7 @@
 ### d)Any other observation that you have made
 ## a)accuracy of the model
 <img src="https://user-images.githubusercontent.com/77987081/115298792-88718380-a123-11eb-966a-96a36a933eee.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77987081/115298905-b48d0480-a123-11eb-94e9-988aa51ccde1.png" alt="alttext" width="700" height="350">
+
 
 
