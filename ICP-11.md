@@ -11,5 +11,17 @@
 <img src="https://user-images.githubusercontent.com/77987081/115298792-88718380-a123-11eb-966a-96a36a933eee.png" alt="alttext" width="700" height="350">
 <img src="https://user-images.githubusercontent.com/77987081/115298905-b48d0480-a123-11eb-94e9-988aa51ccde1.png" alt="alttext" width="700" height="350">
 
+The accuracy of the model is comparatively less when we use the cifar10 data set.
 
+# b)Describe the Data set
+CIFAR-10 is an established computer-vision dataset used for object recognition. It is a subset of the 80 million tiny images dataset and consists of 60,000 32x32 color images containing one of 10 object classes, with 6000 images per class. It was collected by Alex Krizhevsky, Vinod Nair, and Geoffrey Hinton.
+
+The CIFAR-10 dataset consists of 60000 32x32 color images in 10 classes, with 6000 images per class. There are 50000 training images and 10000 test images.
+
+The dataset is divided into five training batches and one test batch, each with 10000 images. The test batch contains exactly 1000 randomly selected images from each class. The training batches contain the remaining images in random order, but some training batches may contain more images from one class than another. Between them, the training batches contain exactly 5000 images from each class.
+
+The classes are completely mutually exclusive. There is no overlap between automobiles and trucks. "Automobile" includes sedans, SUVs, things of that sort. "Truck" includes only big trucks. Neither includes pickup trucks.
+
+# IMPLEMENTATION
+## Importing dataset from keras.io
 
