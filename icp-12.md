@@ -37,3 +37,8 @@ prices.csv: raw, as-is daily prices. Most of data spans from 2010 to the end 201
 ## In summary, using LSTM have a very good result
 
 ## GitHub Repository:
+
+https://github.com/yanamalaanusha/anusha-icp1-spring-2021/tree/main/ICP%2012
+
+## Video URL:
+
