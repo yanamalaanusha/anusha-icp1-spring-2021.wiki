@@ -10,3 +10,4 @@ For this ICP we used text data to train the model for text generation, however, 
 # IMPLEMENTATION: 
 <img src="https://user-images.githubusercontent.com/77987081/116155776-321abc80-a6b0-11eb-9704-4da36de36230.png" alt="alttext" width="700" height="350">
 
+<img src="https://user-images.githubusercontent.com/77987081/116155889-5e363d80-a6b0-11eb-8f37-4da2f705fc25.png" alt="alttext" width="700" height="350">
