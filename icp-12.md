@@ -31,3 +31,9 @@ prices.csv: raw, as-is daily prices. Most of data spans from 2010 to the end 201
 <img src="https://user-images.githubusercontent.com/77987081/116156628-5aef8180-a6b1-11eb-9d3b-f6fb6f07cf1e.png" alt="alttext" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/77987081/116156742-7ce90400-a6b1-11eb-883f-8fef68ab56c0.png" alt="alttext" width="700" height="350">
+
+## LSTM is that using the previous data to predict the future, plots the test data and predicted data as the same time, and we can find that the actual predicted result is that the predicted result is very similar to the several data. Using LSTM just repeat the trending of several data before.
+
+## In summary, using LSTM have a very good result
+
+## GitHub Repository:
