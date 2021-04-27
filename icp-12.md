@@ -44,7 +44,7 @@ prices.csv: raw, as-is daily prices. Most of data spans from 2010 to the end 201
 
 <img src="https://user-images.githubusercontent.com/77987081/116156742-7ce90400-a6b1-11eb-883f-8fef68ab56c0.png" alt="alttext" width="700" height="350">
 
-# LSTM is that using the previous data to predict the future, plots the test data and predicted data as the same time, and we can find that the actual predicted result is that the predicted result is very similar to the several data. Using LSTM just repeat the trending of several data before.
+###  LSTM is that using the previous data to predict the future, plots the test data and predicted data as the same time, and we can find that the actual predicted result is that the predicted result is very similar to the several data. Using LSTM just repeat the trending of several data before.
 
 ## In summary, using LSTM have a very good result
 
@@ -53,4 +53,6 @@ prices.csv: raw, as-is daily prices. Most of data spans from 2010 to the end 201
 https://github.com/yanamalaanusha/anusha-icp1-spring-2021/tree/main/ICP%2012
 
 ## Video URL:
+
+https://youtu.be/ebVHKmtGvVM
 
