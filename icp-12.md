@@ -8,7 +8,11 @@ LSTMs are a complex area of deep learning. It can be hard to get your hands arou
 
 For this ICP we used text data to train the model for text generation, however, RNN (including LSTM) are well known for time series data.
 # IMPLEMENTATION: 
+### Here I imported all required libraries.
+
 <img src="https://user-images.githubusercontent.com/77987081/116155985-832ab080-a6b0-11eb-929a-838f09bbeada.png" alt="alttext" width="700" height="350">
+
+### I took look-back=7 and batch-size=32 for to predict the best model.
 
 <img src="https://user-images.githubusercontent.com/77987081/116155889-5e363d80-a6b0-11eb-8f37-4da2f705fc25.png" alt="alttext" width="700" height="350">
 
@@ -20,9 +24,15 @@ Dataset consists of the following files:
 
 prices.csv: raw, as-is daily prices. Most of data spans from 2010 to the end 2016, for companies new on stock market date range is shorter. There have been approx. 140 stock splits in that time, this set doesn't account for that. prices-split-adjusted.csv: same as prices, but there have been added adjustments for splits. securities.csv: general description of each company with division on sectors fundamentals.csv: metrics extracted from annual SEC 10K fillings (2012-2016), should be enough to derive most of popular fundamental indicators.
 
+### I took Apple dataset.Some of the few companies data in stoke market shows i.e volume weather it is low or high. 
+
 <img src="https://user-images.githubusercontent.com/77987081/116156172-c1c06b00-a6b0-11eb-9583-473e98697c46.png" alt="alttext" width="700" height="350">
 
+### I took only Apple model which is represented with AAPL.
+
 <img src="https://user-images.githubusercontent.com/77987081/116156342-f6342700-a6b0-11eb-8adc-658a24b9d36f.png" alt="alttext" width="700" height="350">
+
+### I took stoke price of the Apple. I divided the dataset for training and testing. 60% for training and 40% for testing . After splitting the data no.of training samples are 1180 and testing samples are 582.
 
 ## parameters to be set to suit the prediction model
 
@@ -30,9 +40,11 @@ prices.csv: raw, as-is daily prices. Most of data spans from 2010 to the end 201
 
 <img src="https://user-images.githubusercontent.com/77987081/116156628-5aef8180-a6b1-11eb-9d3b-f6fb6f07cf1e.png" alt="alttext" width="700" height="350">
 
+### In the graph blue line represented the train predict graph and red,green graph represent the test predict graph  between the apple stoke prices.
+
 <img src="https://user-images.githubusercontent.com/77987081/116156742-7ce90400-a6b1-11eb-883f-8fef68ab56c0.png" alt="alttext" width="700" height="350">
 
-## LSTM is that using the previous data to predict the future, plots the test data and predicted data as the same time, and we can find that the actual predicted result is that the predicted result is very similar to the several data. Using LSTM just repeat the trending of several data before.
+# LSTM is that using the previous data to predict the future, plots the test data and predicted data as the same time, and we can find that the actual predicted result is that the predicted result is very similar to the several data. Using LSTM just repeat the trending of several data before.
 
 ## In summary, using LSTM have a very good result
 
